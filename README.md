@@ -1,6 +1,7 @@
-# pae_2026 — Resistoma de PAEs peruanos
+# Resistoma y filogenia de PAEs peruanos
+**Objetivo:** Caracterizar el perfil de resistencia y la filogenia de los aislamientos clínicos peruanos de *Pseudomonas aeruginosa* (2023–2026).
 
-Acá voy armando el flujo y los resultados del resistoma de *Pseudomonas aeruginosa* de Perú.
+Flujo y los resultados del resistoma de *Pseudomonas aeruginosa* de Perú.
 
 ## 1. De dónde partimos (`metadata.xlsx`)
 - Son 91 cepas clínicas (MALDI-TOF), la mayoría de 2023 (61; 67.0%) y 2026 (17; 18.7%), y también de 2024 (10) y 2025 (3).
