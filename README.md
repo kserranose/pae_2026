@@ -16,3 +16,8 @@ primero se hizo el control de calidad genómico y flujo de trabajo en Bash/scrip
   - **7 genomas de 2026 (`f__Vibrionaceae (UID4865)`, GC ~45.3%)
   - **1 genoma con alerta crítica (`BC-0746-24`, `k__Bacteria (UID203)`):**
   - **19 genomas de `o__Pseudomonadales (UID4488)` con `> 200` contigs:** 
+
+## 4. Anotación con Bakta y preparación de AMRFinderPlus (`n = 64` genomas)
+- **`anotar_bakta.sh`:** Este programa anota los genomas`*.fasta` con Bakta (`--genus Pseudomonas --species aeruginosa --keep-contig-headers --skip-plot -t 120`), verifica `>= 5 GB` libres, limpia `tmp_bakta` y comprime `.gbff`, `.gff3` y `.json`.
+- **`resumen_bakta_64_genomas.xlsx`:** Este bash hace un resumen de anotación de los 64 genomas conservados (longitud 6.28–7.40 Mb, mediana 6.90 Mb; GC 65.5%–66.5%, mediana 65.9%; densidad codificante 88.1%–89.9%, mediana 88.8%; 5,702–6,903 CDS, mediana 6,325.5; 131–350 hipotéticas, mediana 239.0; 57–65 tRNAs, 5–8 rRNAs, 44–56 ncRNAs y 0–4 arreglos CRISPR).
+- **`correr_amrfinder_bakta.sh`:** Este bash descomprime salidas de Bakta (excepto `*.hypotheticals.*`),`.gff3` antes de `##FASTA`, ejecuta `amrfinder --annotation_format bakta --organism Pseudomonas_aeruginosa --plus -t 120` y genera `matriz_resistoma_amrfinder.tsv binaria de ausencia (0) y presencia (1)`.
