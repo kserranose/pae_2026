@@ -29,3 +29,6 @@ Flujo y los resultados del resistoma de *Pseudomonas aeruginosa* de Perú.
 ## 5. Parsnp e IQ-TREE
 - Core con `parsnp 1.6.2`: `parsnp -r AE004091.fasta -d genomas -o parsnp_output`. Al repo solo subio `parsnp.tree` (4 kB) y `parsnp.snps.mblocks` (9 MB).
 - Alineamiento con `harvesttools -i parsnp.ggr -M pae_align.fasta` y árbol en entorno `iqtree` con `iqtree2 -s pae_align.fasta -m MFP -B 1000 -nt AUTO` (`iqtree2 2.0.7`).
+
+## 6. Visualización interactiva en Microreact
+
