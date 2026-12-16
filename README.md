@@ -31,4 +31,4 @@ Flujo y los resultados del resistoma de *Pseudomonas aeruginosa* de Perú.
 - Alineamiento con `harvesttools -i parsnp.ggr -M pae_align.fasta` y árbol en entorno `iqtree` con `iqtree2 -s pae_align.fasta -m MFP -B 1000 -nt AUTO` (`iqtree2 2.0.7`).
 
 ## 6. Visualización interactiva en Microreact
-
+https://microreact.org/project/1hYu43Nn9LoYGomj6GdyTQ-resistoma-pae
